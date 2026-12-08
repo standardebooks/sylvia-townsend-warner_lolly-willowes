@@ -38,27 +38,27 @@
 		<meta property="file-as" refines="#fulltitle">Lolly Willowes or The Loving Huntsman</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-2">Humorous stories</dc:subject>
-		<dc:subject id="subject-3">Feminist fiction</dc:subject>
-		<dc:subject id="subject-4">Sex role--Fiction</dc:subject>
-		<dc:subject id="subject-5">Paranormal fiction</dc:subject>
-		<dc:subject id="subject-6">England--Social life and customs--20th century--Fiction</dc:subject>
-		<dc:subject id="subject-7">Single women--England--Social conditions--Fiction</dc:subject>
-		<dc:subject id="subject-8">Witches--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85047114</meta>
+		<dc:subject id="subject-2">Humorous stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85062975</meta>
+		<dc:subject id="subject-3">Feminist fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh94007953</meta>
+		<dc:subject id="subject-4">Sex role--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008111482</meta>
+		<dc:subject id="subject-5">Paranormal fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh98004865</meta>
+		<dc:subject id="subject-6">England--Social life and customs--20th century--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008114942</meta>
+		<dc:subject id="subject-7">Single women--England--Social conditions--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Witches--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
